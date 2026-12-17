@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-adds-digital-gifting-to-the-nail-salon-growth-toolki
 excerpt: "Nail salons looking to grow can add digital gift cards to their toolkit for better cash flow, stronger retention and new customer reach."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
 ---

@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-adds-sparkle-to-birthdays-anniversaries-and-holidays
 excerpt: "From milestones to festive days, the gift of beauty and self-care helps when the perfect present is hard to name."
 category: "finance-economy"
 date: "2026-12-17"
-coverImage: "/images/go-nails-e-gift-card-b2c.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
 ---
