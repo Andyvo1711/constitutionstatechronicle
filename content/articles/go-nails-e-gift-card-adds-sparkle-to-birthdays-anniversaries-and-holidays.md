@@ -17,6 +17,8 @@ For people who appear to have everything, a little sparkle and pampering can do 
 
 The Go Nails E-Gift Card is a digital nail salon gift card for all of these moments.
 
+Summer may seem early for holiday shopping, but a little planning now can make the year-end season feel much lighter.
+
 ## One Gift, Many Occasions
 
 It can also simply say thank you. Whatever the reason, a fresh manicure or calm pedicure brings a sense of ease.
