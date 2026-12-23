@@ -5,7 +5,7 @@ excerpt: "Connecticut school districts are rolling out statewide AI literacy tra
 category: "education"
 date: "2026-07-21"
 coverImage: "https://images.unsplash.com/photo-1763568258239-d3b5c95019af?q=80&w=1600&auto=format&fit=crop"
-featured: true
+featured: false
 imageCredit: "Photo: Unsplash/Daniil Komov"
 ---
 

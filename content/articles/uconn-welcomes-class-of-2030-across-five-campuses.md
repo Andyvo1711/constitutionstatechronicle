@@ -5,7 +5,7 @@ excerpt: "Nearly 7,400 new undergraduates, including about 6,400 first-year stud
 category: "education"
 date: "2026-08-26"
 coverImage: "/images/news-uconn-welcomes-class-of-2030-across-five-campuses.jpg"
-featured: false
+featured: true
 imageCredit: "Photo: Sydney Herdle/UConn"
 ---
 
